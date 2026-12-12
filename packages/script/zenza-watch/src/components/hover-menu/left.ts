@@ -34,7 +34,7 @@ export class LeftHoverMenu extends LitElement {
   accessor videoId: VideoId | `${number}` | undefined;
 
   @queryAssignedElements({selector: "zenza-hover-menu-button", slot: "menu", flatten: true})
-  accessor menuButtons: HoverMenuButton[];
+  accessor menuButtons!: HoverMenuButton[];
 
   constructor() {
     const already = document.querySelector(TAG_NAME_LEFT);
