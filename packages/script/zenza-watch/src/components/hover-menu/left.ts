@@ -1,5 +1,9 @@
 import {LitElement, html, css} from "lit";
-import {customElement, property, queryAssignedElements} from "lit/decorators.js";
+import {
+  customElement,
+  property,
+  queryAssignedElements,
+} from "lit/decorators.js";
 import {styleMap} from "lit/directives/style-map.js";
 
 import type {VideoId} from "@nico-zenza/api-wrapper";
@@ -33,7 +37,11 @@ export class LeftHoverMenu extends LitElement {
   @property({attribute: "data-video-id", reflect: true})
   accessor videoId: VideoId | `${number}` | undefined;
 
-  @queryAssignedElements({selector: "zenza-hover-menu-button", slot: "menu", flatten: true})
+  @queryAssignedElements({
+    selector: "zenza-hover-menu-button",
+    slot: "menu",
+    flatten: true,
+  })
   accessor menuButtons!: HoverMenuButton[];
 
   constructor() {
