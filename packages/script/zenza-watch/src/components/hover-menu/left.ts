@@ -71,6 +71,9 @@ export class LeftHoverMenu extends LitElement {
       @slotchange=${this.#onSlotchange.bind(this)}></slot>`;
   }
 
-  #onSlotchange(ev: Event) {string
+  #onSlotchange(ev: Event) {
+    for (const button of this.menuButtons) {
+      button.videoId = this.videoId;
+    }
   }
 }
