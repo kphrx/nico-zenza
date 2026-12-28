@@ -42,9 +42,9 @@
     "colorette": "^2.0.20",
     "eslint": "^9.29.0",
     "eslint-config-prettier": "^10.2.0",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "husky": "^9.1.7",
-    "lint-staged": "^17.7.0",
+    "lint-staged": "^17.7.1",
     "prettier": "^3.10.3",
     "rollup": "^4.71.1",
     "rollup-plugin-import-css": "^4.2.1",
@@ -52,7 +52,7 @@
     "tslib": "^2.9.1",
     "tsx": "^4.23.16",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.76.0"
+    "typescript-eslint": "^8.77.0"
   },
   "workspaces": [
     "packages/script/zenza-watch",
